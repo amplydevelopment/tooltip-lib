@@ -1,0 +1,18 @@
+# Source files (dist is published)
+src/
+
+# Development files
+examples/
+rollup.config.js
+.gitignore
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Tests
+coverage/
