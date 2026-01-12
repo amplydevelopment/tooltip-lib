@@ -1,4 +1,5 @@
 import resolve from "@rollup/plugin-node-resolve";
+import replace from "@rollup/plugin-replace";
 import terser from "@rollup/plugin-terser";
 import typescript from "@rollup/plugin-typescript";
 import postcss from "rollup-plugin-postcss";
@@ -13,6 +14,11 @@ export default [
       sourcemap: true,
     },
     plugins: [
+      replace({
+        preventAssignment: true,
+        "process.env.NODE_ENV":
+          JSON.stringify("production"),
+      }),
       resolve(),
       typescript({
         tsconfig: "./tsconfig.json",
@@ -32,6 +38,11 @@ export default [
       sourcemap: true,
     },
     plugins: [
+      replace({
+        preventAssignment: true,
+        "process.env.NODE_ENV":
+          JSON.stringify("production"),
+      }),
       resolve(),
       typescript({
         tsconfig: "./tsconfig.json",
