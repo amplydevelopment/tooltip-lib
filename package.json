@@ -1,6 +1,6 @@
 {
   "name": "@amplydevteam/tooltip",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "A zero-config, attribute-based tooltip library for Webflow",
   "type": "module",
   "main": "dist/tooltip.js",
