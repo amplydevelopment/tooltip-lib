@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# NPM config (may contain tokens)
+.npmrc
+
 # Build output
 dist/
 
